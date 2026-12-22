@@ -7,12 +7,14 @@
 <p align="center">A Mac web browser where the page takes the whole window.</p>
 
 <p align="center">
-  <a href="https://github.com/jbrnzl/elio-releases/releases/latest/download/Elio.dmg">
+  <a href="https://github.com/jbrnzl/elio/releases/latest/download/Elio.dmg">
     <img src="https://img.shields.io/badge/Download_Elio_for_Mac-5B39C9?style=for-the-badge&logo=apple&logoColor=white" alt="Download Elio for Mac" height="48">
   </a>
 </p>
 
 <p align="center"><sub>For Macs with an Apple chip (M1 or later) and macOS 26 or later.</sub></p>
+
+> **Elio has moved to [jbrnzl/elio](https://github.com/jbrnzl/elio)**: its code, new versions and issues are there. This repository keeps the earlier versions, and lets old copies of Elio update themselves.
 
 ## How to install
 
